@@ -1,3 +1,5 @@
+*Use a different page for a different functional area* 
+
 Welcome to the Hercules-PCBA wiki!
 
 Zynq 7000 based Machine Vision, Sensor Fusion, and Machine Learning Development Board 
