@@ -28,7 +28,7 @@ The system on chip combines a microprocessor and fpga fabric on the same package
 
 NOR flash is used for loading the system boot loader. There are 2 NOR flashes for redundancy. One stores the active flash program and the other is for standby and system upgrades. This is connected to the Quad SPI controller on the MP block of the Zynq 7000. Dual data rate is enabled for faster data transfers. 
 
-NAND flash is used for file and image storage including an EMMC and SD Card. These are connected through SDIO. A SD Card connection is included for camera integration. 
+NAND flash is used for file and image storage including an EMMC and SD Card. These are connected through SDIO. A SD Card connection is included for camera integration. This is used for the secondary boot device.
 
 JTAG includes strapping resistors to select the board source, either through JTAG or from a flash device. Connected to the dedicated JTAG controller.
 
